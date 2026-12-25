@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script async src="https://www.googletagmanager.com/gtag/js?id=G-31X95ZVS17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var q=location.search||"",me=false;try{if(/[?&]me=1(&|$)/.test(q))localStorage.setItem("dxb_me","1");if(/[?&]me=0(&|$)/.test(q))localStorage.removeItem("dxb_me");me=localStorage.getItem("dxb_me")==="1"}catch(x){}var c={page_location:location.origin+location.pathname};if(me)c.traffic_type="internal";gtag("js",new Date());gtag("config","G-31X95ZVS17",c);})();</script><title>AIから使う「わりかんドライブ」使い方と個人情報の扱い</title><meta name="description" content="Claude などの AI に聞くだけで、九州の高速代とガソリン代の割り勘を計算できます。つなぎ方、聞き方の例、できないこと、入れた内容の扱いをまとめました。"><link rel="canonical" href="https://dxbears1972-maker.github.io/club-calendar/warikan/ai/"><meta property="og:type" content="website"><meta property="og:title" content="AIから使う「わりかんドライブ」使い方と個人情報の扱い"><meta property="og:description" content="Claude などの AI に聞くだけで、九州の高速代とガソリン代の割り勘を計算できます。つなぎ方、聞き方の例、できないこと、入れた内容の扱いをまとめました。"><meta property="og:url" content="https://dxbears1972-maker.github.io/club-calendar/warikan/ai/"><meta property="og:image" content="https://dxbears1972-maker.github.io/club-calendar/warikan/ogp.jpg"><meta name="twitter:card" content="summary_large_image"><style>:root{--g:#0D4C30;--g2:#e6f5fd;--o:#dc6a0a;--ink:#2b2b2b;--sub:#555;--line:#dbe7ee;--bg:#f3f9fc}
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:17px}
+main{max-width:560px;margin:0 auto;padding:16px}
+h1{font-size:23px;line-height:1.45;margin:8px 0 10px;color:var(--g)}h2{font-size:19px;color:var(--g);margin:24px 0 8px}
+p{margin:0 0 12px}.sub{color:var(--sub);font-size:15px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+a.go{display:block;background:var(--o);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;border-radius:12px;padding:13px 16px;margin:10px 0;text-align:center}
+ul.list{list-style:none;padding:0;margin:0}ul.list li{border-bottom:1px solid var(--line)}ul.list li:last-child{border-bottom:0}
+ul.list a{display:block;padding:12px 4px;color:var(--g);font-weight:bold;text-decoration:underline}ul.list span{color:var(--sub);font-weight:normal;font-size:14px;display:block;text-decoration:none}
+.line{border:2px solid var(--g);border-radius:14px;padding:16px;text-align:center;background:#fff;margin:20px 0}
+.line b{display:block;font-size:18px;color:var(--g)}.line span{display:block;font-size:15px;color:var(--sub);margin-top:8px}
+.line a{display:inline-block;margin-top:12px;background:var(--g);color:#fff;font-weight:bold;font-size:18px;text-decoration:none;border-radius:12px;padding:12px 22px}
+header a,footer a{color:var(--g);font-weight:bold}footer{font-size:14px;color:var(--sub);text-align:center;margin:24px 0}ul.tr li{padding:10px 4px}ul.tr b{color:var(--g)}ul.tr span{display:block;color:var(--sub);font-size:15px}.big{font-size:19px;font-weight:bold;color:var(--g);text-align:center;margin:4px 0 12px}h3{font-size:17px;color:var(--g);margin:18px 0 4px}</style></head><body><main><header><a href="../">‹ わりかんドライブ</a></header>
+<h1>AIに聞いて、<br>車代を割り勘する</h1>
+<p>Claude などの AI から、わりかんドライブの計算を呼び出せます。九州（と下関）の高速道路が対象です。無料で、登録もログインも要りません。</p>
+
+<h2>つなぎ方（Claude の例）</h2>
+<div class="card"><ol><li>Claude の設定で「コネクタ」を開き、「カスタムコネクタを追加」を選びます。</li><li>名前に「わりかんドライブ」、URL に次を入れます。<br><b style="word-break:break-all">https://warikan.dxbears-office.workers.dev/mcp</b></li><li>追加すると、チャットから使えます。認証はありません。</li></ol><p class="sub">コネクタの追加の可否や画面の名前は、お使いのプランや時期で変わります。</p></div>
+
+<h2>聞き方の例</h2>
+<ul class="list tr"><li>「太宰府ICから長崎ICまで4人で乗り合わせ。1人いくら？」</li><li>「みやま柳川ICから鹿児島ICまで往復、3人。1月9日の8時に出て、10日の17時に帰ります」</li><li>「福岡ICから熊本IC、大人2人と子供2人。軽自動車で、駐車料金が500円」</li></ul>
+
+<h2>入れられるもの</h2>
+<p>乗るインターと降りるインター、人数（10人まで）は必ず要ります。ほかに、子供の人数、往復、行きと帰りの日時、インターまでの一般道の距離、福岡・北九州の都市高速、軽自動車、ETCか現金か、1kmあたりのガソリン代（10〜50円）、駐車料金を足せます。</p>
+
+<h2>ご注意</h2>
+<ul class="list tr"><li><b>金額は概算です</b><span>正確な高速代は、道路会社の料金検索か ETC の利用照会で確かめてください。</span></li><li><b>九州の外は計算できません</b><span>高速道路だけでつながっていない区間も計算できません。</span></li><li><b>分け合うのは実費です</b><span>ガソリン代・高速代・駐車料金を分けるための道具です。</span></li></ul>
+<p class="sub">高速道路の距離は、「国土数値情報（高速道路時系列データ）」（国土交通省）を加工して作成しています（CC BY 4.0）。</p>
+
+<h2 id="privacy">入れた内容の扱い（個人情報）</h2>
+<ul class="list tr">
+<li><b>受け取るもの</b><span>AI から届くのは、上の「入れられるもの」だけです。お名前・連絡先・位置情報・会話の全文は受け取りません。</span></li>
+<li><b>使いみち</b><span>計算して答えを返すためだけに使います。わりかんドライブの側で、入れた内容を保存しません。</span></li>
+<li><b>ほかに送るもの</b><span>割り算のため、距離・料金・人数などの数字を、DXベアーズが Google Apps Script に置いている計算の窓口へ送ります。インターの名前と日時は送りません。</span></li>
+<li><b>通信の会社</b><span>窓口は Cloudflare、割り算は Google のサービスで動いています。接続元や時刻などの通信の記録が、各社の決まりに沿って一定期間残ることがあります。</span></li>
+<li><b>答えに付くリンク</b><span>同じ内容を画面で開くリンクには、インターの名前や日時が入ります。開いたページでは、利用の数を知るために Google アナリティクスを使っています。</span></li>
+<li><b>AI の側</b><span>会話の内容の扱いは、お使いの AI の会社の決まりによります。</span></li>
+</ul>
+
+<h2>お問い合わせ</h2>
+<p>DXベアーズ　<a href="mailto:dxbears.office@gmail.com">dxbears.office@gmail.com</a></p>
+<p class="sub">2026年12月25日 作成</p>
+
+<h2 lang="en">In English</h2>
+<p lang="en">Warikan Drive splits highway tolls and fuel costs for trips on expressways in Kyushu, Japan (including Shimonoseki). Add the connector URL above; no sign-in is needed and it is free. The tool is read-only. Amounts are estimates.</p>
+<p lang="en"><b>Privacy:</b> we receive only the trip details passed to the tool (interchange names, number of people, dates and vehicle options), use them only to calculate the answer, and do not store them. Numbers such as distance, fees and headcount are sent to our Google Apps Script endpoint to split the total. Cloudflare and Google may keep network logs under their own policies. Contact: dxbears.office@gmail.com</p>
+<footer>わりかんドライブ（DXベアーズ）｜<a href="../">ふつうの計算はこちら</a></footer></main></body></html>
